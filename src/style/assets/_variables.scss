@@ -1,0 +1,39 @@
+:root{
+    //colors
+
+        //primary
+
+        //secondary
+
+        //black and white
+        --black: hsl(0, 0%, 0%);
+        --gray-25: hsl(0, 0%, 25%);
+        --gray-50: hsl(0, 0%, 50%);
+        --gray-75: hsl(0, 0%, 75%);
+        --white: hsl(0, 0%, 100%);
+
+        //transparency
+            //black
+            --black-75: hsla(0, 0%, 0%, 0.75);
+            --black-50: hsla(0, 0%, 0%, 0.5);
+            --black-25: hsla(0, 0%, 0%, 0.25);
+            --black-5: hsla(0, 0%, 0%, 0.05);
+
+            //white
+            --white-75: hsla(0, 0%, 100%, 0.75);
+            --white-50: hsla(0, 0%, 100%, 0.5);
+            --white-25: hsla(0, 0%, 100%, 0.25);
+            --white-5: hsla(0, 0%, 100%, 0.05);
+
+
+    //typography
+
+    //sizes
+    --size-1: 1rem;
+    --size-2: 1.25rem;
+    --size-3: 1.5rem;
+    --size-4: 1.75rem;
+    --size-5: 2rem;
+    --heads: 3em;
+
+}
